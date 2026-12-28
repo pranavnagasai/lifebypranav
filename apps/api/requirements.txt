@@ -1,0 +1,15 @@
+fastapi==0.169.1
+uvicorn[standard]==0.58.0
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.11
+pydantic-settings==2.16.4
+python-multipart==0.0.37
+openpyxl==3.1.5
+xlrd==2.0.2
+msoffcrypto-tool==6.1.2
+defusedxml==0.7.1
+cryptography==51.0.1
+httpx==0.29.0
+# tests
+pytest==9.2.0

@@ -1,0 +1,25 @@
+# secrets and personal bank files: never commit
+.env
+.env.*
+!.env.example
+/*.xls
+/*.xlsx
+/*.csv
+/*.pdf
+node_modules/
+.next/
+out/
+.venv/
+__pycache__/
+.pytest_cache/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# transfer archives can hold .env
+*.zip
+
+# Android signing keys: keep them outside the project
+*.jks
+*.keystore
+keystore.properties
